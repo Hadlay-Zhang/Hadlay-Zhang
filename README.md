@@ -1,6 +1,6 @@
 - 👋 Hi, I'm @Hadlay.Zhang. I'm a CS PhD student at Pennsylvania State University, advised by Prof. [Lu Cheng](https://lcheng.org/).
-- 📘 I’m interested in Multimodal Learning and Multi-Agent Systems. I'm open to research collaborations, so feel free to reach out!
-- 📫 How to reach me: hadlay.zhang@gmail.com or zz10068@nyu.edu
+- 📘 I’m interested in Multimodal Learning, World Models and Multi-Agent Systems. I'm open to research collaborations, so feel free to reach out!
+- 📫 How to reach me: hadlay.zhang@gmail.com or zxz5623@psu.edu
 
 [![](https://raw.githubusercontent.com/Hadlay-Zhang/Hadlay-Zhang/main/profile-summary-card-output/algolia/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/Hadlay-Zhang/Hadlay-Zhang/main/profile-summary-card-output/algolia/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/Hadlay-Zhang/Hadlay-Zhang/main/profile-summary-card-output/algolia/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
